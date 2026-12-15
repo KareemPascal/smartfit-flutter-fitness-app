@@ -1,4 +1,4 @@
-# SmartFit: Flutter workout planner & gym finder
+# SmartFit: Flutter Workout Planner & Gym Finder
 
 A cross-platform Flutter app that builds personalised workout splits, tracks
 sessions and weekly check-ins, and finds nearby gyms on a map.
